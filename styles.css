@@ -1,0 +1,89 @@
+body{
+  background-color: rgb(252, 237, 237);
+}
+.header{
+  height: 35px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position:fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  background-color:rgba(255, 255, 255, 0.541);
+  border-bottom-width: 1px;
+  border-style: solid;
+  border-bottom-color: rgb(221, 221, 221);
+  z-index: 100;
+  padding: 20px;
+  text-align: center;
+}
+
+.name{
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(73, 8, 8);
+}
+
+.githublink{
+  padding-top: 20px;
+  padding-right: 100px;
+  text-align: center;
+  color: rgb(73, 8, 8);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.aboutmetitle{
+  font-size: 16px;
+  color: rgb(73, 8, 8);
+  font-weight: bold;
+  font-style:italic;
+
+}
+.aboutme{
+  padding-top: 100px;
+  color: rgb(139, 5, 5);
+}
+.projects{
+  display:grid;
+}
+.projectsname{
+  color: rgb(73, 8, 8);
+  font-size: 16px;
+}
+.project-1{
+  padding-top: 60px;
+  color: rgb(139, 5, 5)
+}
+.project-2{
+  padding-top: 60px;
+  color: rgb(139, 5, 5)
+}
+.image{
+  height:250px;
+  display:block;
+  padding-bottom:10px;
+}
+.image:hover{
+  cursor:pointer;
+  transform: scale(1.05);
+  transition: 0.15s;
+}
+.link{
+  padding-left: 5px;
+  color: rgb(139, 5, 5);
+}
+.link:hover{
+  transition:0.15s;
+  color: rgba(139, 5, 5, 0.712)
+}
+.link:active{
+  color: rgba(139, 5, 5, 0.521)
+}
+
+footer{
+  padding-top:30px;
+  padding-bottom:30px;
+  color: rgb(66, 57, 68);
+  font-size: 12px;
+  font-style: italic;
+  font-weight: bold;
+}
